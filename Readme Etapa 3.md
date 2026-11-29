@@ -230,9 +230,7 @@ Con N = 1, 47 combinaciones pasan a reportarse por área (porque el área se rev
 ### Casos límite reales y cómo se resolvieron
 
 **Una combinación de una sola carrera.** El enunciado dice que una combinación con cursos de una sola carrera es válida mientras no supere su máximo; sin embargo, con un máximo de 70 % para cada carrera, una combinación de una sola carrera
-tiene el 100 % de los créditos y siempre lo supera. Al probar con los archivos de una sola carrera esto se vio claramente: el archivo de Computadores (7 combinaciones) y el de Física (24) salen **con 0 combinaciones válidas**, todas rechazadas por balance.
-No se inventó ninguna excepción para estos casos, porque sería escribir una regla especial que el enunciado no pide; en cambio, se verifica que la regla se comporta como debe cuando la política cambia (con `max_percentage('Ingenieria en Computadores', 100)`, en
-`tests/policyCambiada.pl`, una combinación de una sola carrera ya cumple), y se documenta aquí que la política de ejemplo, tal como está, solo deja pasar combinaciones que mezclan carreras.
+tiene el 100 % de los créditos y siempre lo supera; para resolver esto, simplemente se usa una de las politicas modificadas `PolicyCE.pl` o `PolicyFI.pl` en las cuales el porcentaje de la carrera correspondiente es igual al 100%.
 
 **Combinaciones con 0 créditos.** Hay cursos con grupos y 0 créditos (por ejemplo `SE1100`), así que el caso es real: una combinación formada solo por cursos así tiene 0 créditos totales. Si el porcentaje se calculara dividiendo, esta
 combinación daría una división entre cero. En su lugar, la regla de balance compara `CreditosCarrera * 100 > MaxPorcentaje * CreditosTotales`, que no divide, está definida cuando el total es 0 (la combinación cumple), y funciona igual si el porcentaje es entero o decimal, sin errores de redondeo.
