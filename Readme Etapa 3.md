@@ -230,7 +230,7 @@ Con N = 1, 47 combinaciones pasan a reportarse por área (porque el área se rev
 ### Casos límite reales y cómo se resolvieron
 
 **Una combinación de una sola carrera.** El enunciado dice que una combinación con cursos de una sola carrera es válida mientras no supere su máximo; sin embargo, con un máximo de 70 % para cada carrera, una combinación de una sola carrera
-tiene el 100 % de los créditos y siempre lo supera; para resolver esto, simplemente use una de las politicas modificadas `PolicyCE.pl` o `PolicyFI.pl` en las cuales el porcentaje de la carrera correspondiente es igual al 100%.
+tiene el 100 % de los créditos y siempre lo supera; para resolver esto, simplemente se usa una de las politicas modificadas `PolicyCE.pl` o `PolicyFI.pl` en las cuales el porcentaje de la carrera correspondiente es igual al 100%.
 
 **Combinaciones con 0 créditos.** Hay cursos con grupos y 0 créditos (por ejemplo `SE1100`), así que el caso es real: una combinación formada solo por cursos así tiene 0 créditos totales. Si el porcentaje se calculara dividiendo, esta
 combinación daría una división entre cero. En su lugar, la regla de balance compara `CreditosCarrera * 100 > MaxPorcentaje * CreditosTotales`, que no divide, está definida cuando el total es 0 (la combinación cumple), y funciona igual si el porcentaje es entero o decimal, sin errores de redondeo.

@@ -27,9 +27,15 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="35919a22-8a18-4bab-85e7-9c788a74b62f" name="Changes" comment="Cambio a pruebaRazon.pl para acatar mejor las instrucciones del proyecto">
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="35919a22-8a18-4bab-85e7-9c788a74b62f" name="Changes" comment="Se corrigieron las tildes en varios scripts">
+      <change beforePath="$PROJECT_DIR$/.idea/Proyecto-CEmestre---Paradigmas-de-programacion-II-semestre-2026.iml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C - Etapa 1/HistorialEstudianteCE.txt" beforeDir="false" afterPath="$PROJECT_DIR$/C - Etapa 1/HistorialEstudianteCE.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C - Etapa 1/HistorialEstudianteFI.txt" beforeDir="false" afterPath="$PROJECT_DIR$/C - Etapa 1/HistorialEstudianteFI.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Racket - Etapa 2/PreferenciasCE.rktd" beforeDir="false" afterPath="$PROJECT_DIR$/Racket - Etapa 2/PreferenciasCE.rktd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Racket - Etapa 2/PreferenciasFI.rktd" beforeDir="false" afterPath="$PROJECT_DIR$/Racket - Etapa 2/PreferenciasFI.rktd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run_all.bat" beforeDir="false" afterPath="$PROJECT_DIR$/run_all.bat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run_all.sh" beforeDir="false" afterPath="$PROJECT_DIR$/run_all.sh" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -107,7 +113,7 @@
     &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
     &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
     &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Development&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;C:/Users/Bryan/Downloads/Proyecto-CEmestre---Paradigmas-de-programacion-II-semestre-2026&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
@@ -193,6 +199,7 @@
       <workItem from="1794458554791" duration="10000" />
       <workItem from="1795492570105" duration="2490000" />
       <workItem from="1795509272412" duration="7000" />
+      <workItem from="1795980061404" duration="4000" />
     </task>
     <task id="LOCAL-00001" summary="Implementacion del detector de choques de horario, con sus respectivos casos de prueba. (implementacion hecha por el compañero jorge porras en la branch de &quot;development&quot;, yo solo me encargue de revisarla y hacer el commit a main).">
       <option name="closed" value="true" />
@@ -274,7 +281,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795404255233</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="Se corrigieron las tildes en varios scripts">
+      <option name="closed" value="true" />
+      <created>1795748333718</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1795748333718</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -307,6 +322,7 @@
     <MESSAGE value="Correccion de tipo" />
     <MESSAGE value="Solucion del error en generacion de combinaciones que se encontro en la defensa" />
     <MESSAGE value="Cambio a pruebaRazon.pl para acatar mejor las instrucciones del proyecto" />
-    <option name="LAST_COMMIT_MESSAGE" value="Cambio a pruebaRazon.pl para acatar mejor las instrucciones del proyecto" />
+    <MESSAGE value="Se corrigieron las tildes en varios scripts" />
+    <option name="LAST_COMMIT_MESSAGE" value="Se corrigieron las tildes en varios scripts" />
   </component>
 </project>
